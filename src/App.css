@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+}
+
+svg {
+  overflow: hidden;
+  overflow-clip-margin: content-box;
+}
+
+button {
+  cursor: pointer;
+}
+:not(svg) {
+  transform-origin: 0px 0px;
+}
+
+.card_path path {
+  stroke: #e9fb65;
+}
+
+.card_path_type path {
+  fill: #e9fb65;
+}
+
+.mask-image-style {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+
+  /* Mask from public folder (e.g. /mask.svg) */
+  mask-image: url("/download.svg"); /* or .png/.webp/etc */
+  -webkit-mask-image: url("/download.svg");
+
+  /* Optional: adjust mask mode and position */
+  mask-repeat: no-repeat;
+  mask-size: cover;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: cover;
+
+  /* Box shadow */
+  box-shadow: rgba(33, 36, 51, 0.03) 0px 6px 12px,
+    rgba(33, 36, 51, 0.02) 0px 0px 4px;
+
+  /* Gradient background */
+  background: linear-gradient(
+    rgba(37, 39, 48, 0) 21.13%,
+    rgba(37, 39, 48, 0.176) 35.68%,
+    rgb(37, 39, 48) 64.96%
+  );
+}
+
+.leaflet-bottom.leaflet-right {
+  display: none !important;
+}
+
+/* Global CSS or module */
+.leaflet-popup-tip-container {
+  margin-left: -5px !important;
+  display: none !important;
+}
+.leaflet-popup-tip {
+  margin: -12px auto 0 !important;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  padding: 0px !important;
+}
+
+.leaflet-popup-content-wrapper {
+  background-color: #0a1411 !important;
+  padding: 0px !important;
+}
+
+.leaflet-container a.leaflet-popup-close-button {
+  color: #222 !important;
+  font-size: 18px !important;
+  display: none;
+}
+
+.leaflet-container {
+  /* width: 100wh; */
+  height: 100vh;
+}
+
+.activeIcons path {
+  stroke: #e9fb65 !important;
+}
+
+.container__home {
+  max-width: 1280px;
+  margin-inline: auto;
+  /* padding-inline: 16px; */
+}
+
+.container_md {
+  max-width: 1180px;
+  margin-inline: auto;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pac-container {
+  border-style: none !important;
+}
+
+.separatore {
+  background: linear-gradient(
+    90deg,
+    rgba(230, 230, 232, 0) 0%,
+    rgba(230, 230, 232, 0.1) 8.34%,
+    #373942 50%,
+    rgba(230, 230, 232, 0.1) 91.67%,
+    rgba(230, 230, 232, 0) 100%
+  );
+  width: 100%;
+  height: 0.0625rem;
+}
